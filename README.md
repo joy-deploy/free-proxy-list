@@ -379,3 +379,4 @@ For questions or premium proxy inquiries:
 ⭐ **Star this repository if it's useful!** ⭐
 
 *Note: The free proxy lists provided here are collected from public sources. While we strive to keep the lists up-to-date and working, we cannot guarantee their performance or availability.*
+http://66.252.54.34:80
